@@ -246,6 +246,7 @@ ol {
 }
 
 #log {
+  font-size: 20px;
   max-width: 20rem;
   color: #3f3b00;
   list-style: none;
