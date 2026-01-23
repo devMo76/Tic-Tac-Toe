@@ -356,3 +356,30 @@ ol {
     transform: scale(1);
   }
 }
+
+.game-square {
+  width: 8rem;
+  height: 8rem;
+  border: none;
+  background: #aca788;
+  color: #3f3b00;
+  font-size: 5rem;
+  cursor: pointer;
+  font-family: "Caprasimo", cursive;
+  padding: 1rem;
+  transition:
+    transform 0.15s ease,
+    background-color 0.15s ease;
+  border-radius: 4px;
+}
+
+.game-square:hover:not(:disabled) {
+  background: #b8b095;
+  transform: scale(1.05);
+}
+
+.game-square:active:not(:disabled) {
+  transform: scale(0.95);
+  background: #9a9674;
+  animation: button-click 0.3s ease;
+}
